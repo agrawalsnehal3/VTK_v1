@@ -1,0 +1,68 @@
+NAME
+  VTK::RenderingOpenGL2
+LIBRARY_NAME
+  vtkRenderingOpenGL2
+IMPLEMENTABLE
+KIT
+  VTK::OpenGL
+GROUPS
+  Rendering
+IMPLEMENTS
+  VTK::RenderingCore
+  VTK::RenderingLabel
+SPDX_LICENSE_IDENTIFIER
+  BSD-3-Clause AND MIT
+SPDX_COPYRIGHT_TEXT
+  Copyright (c) Ken Martin, Will Schroeder, Bill Lorensen
+  Copyright (c) 2019-2021 Kitware SAS
+  Copyright (c) 2021-2025 Michael Migliore, Mathieu Westphal
+  Copyright (c) 2025 F3D-APP Foundation
+  Copyright (c) Tim Gfrerer
+DEPENDS
+  VTK::CommonCore
+  VTK::CommonDataModel
+  VTK::FiltersGeneral
+  VTK::IOCore
+  VTK::IOImage
+  VTK::RenderingCore
+  VTK::RenderingHyperTreeGrid
+  VTK::RenderingLabel
+  VTK::RenderingUI
+  VTK::glad
+  VTK::x11
+PRIVATE_DEPENDS
+  VTK::CommonColor
+  VTK::CommonExecutionModel
+  VTK::CommonMath
+  VTK::CommonSystem
+  VTK::CommonTransforms
+  VTK::ImagingCore
+  VTK::RenderingFreeType
+  VTK::vtksys
+  VTK::nlohmannjson
+TEST_DEPENDS
+  VTK::CommonColor
+  VTK::CommonSystem
+  VTK::FiltersExtraction
+  VTK::FiltersGeneral
+  VTK::FiltersGeometry
+  VTK::FiltersProgrammable
+  VTK::FiltersSources
+  VTK::FiltersTexture
+  VTK::IOExodus
+  VTK::IOExport
+  VTK::IOImage
+  VTK::IOLegacy
+  VTK::IOParallel
+  VTK::IOPLY
+  VTK::IOXML
+  VTK::ImagingGeneral
+  VTK::ImagingSources
+  VTK::InteractionStyle
+  VTK::glad
+  VTK::RenderingAnnotation
+  VTK::RenderingFreeType
+  VTK::RenderingImage
+  VTK::TestingCore
+  VTK::TestingRendering
+INCLUDE_MARSHAL

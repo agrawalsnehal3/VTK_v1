@@ -1,0 +1,17 @@
+# This file should always contain exact version references so that we know what
+# we are actually testing at any given point.
+
+# numpy
+numpy==2.5.4
+
+# Web modules
+aiohttp==3.9.5
+wslink==1.9.1
+
+# setuptools required for distutils since python 3.12+
+setuptools==75.5.0
+
+# For XArray to vtkNetCDFCFReader connector
+xarray==2026.9.0
+netcdf4==1.7.4
+cftime==1.6.6.1

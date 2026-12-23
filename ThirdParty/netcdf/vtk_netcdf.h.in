@@ -1,0 +1,19 @@
+// SPDX-FileCopyrightText: Copyright (c) Ken Martin, Will Schroeder, Bill Lorensen
+// SPDX-License-Identifier: BSD-3-Clause
+#ifndef vtk_netcdf_h
+#define vtk_netcdf_h
+
+/* Use the netcdf library configured for VTK.  */
+#cmakedefine01 VTK_MODULE_USE_EXTERNAL_vtknetcdf
+
+#if VTK_MODULE_USE_EXTERNAL_vtknetcdf
+# include <netcdf.h>
+#else
+# include <vtknetcdf/include/netcdf.h>
+/* Unlike an external netcdf.h, the bundled one does not include
+   netcdf_meta.h. The Exodus library needs it (NC_HAS_HDF5) to use the
+   netcdf-4 groups. */
+# include <vtknetcdf/include/netcdf_meta.h>
+#endif
+
+#endif

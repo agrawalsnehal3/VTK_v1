@@ -1,0 +1,6 @@
+* text=auto
+*.h5 binary
+test/testfiles/plist_files/* binary
+
+# XXX(kitware): ignore whitespace in all files
+* -whitespace

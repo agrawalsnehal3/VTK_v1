@@ -1,0 +1,49 @@
+NAME
+  VTK::RenderingWebGPU
+LIBRARY_NAME
+  vtkRenderingWebGPU
+GROUPS
+  Rendering
+IMPLEMENTS
+  VTK::RenderingCore
+  VTK::RenderingLabel
+SPDX_LICENSE_IDENTIFIER
+  BSD-3-Clause
+SPDX_COPYRIGHT_TEXT
+  Copyright (c) Ken Martin, Will Schroeder, Bill Lorensen
+DEPENDS
+  VTK::CommonCore
+  VTK::RenderingCore
+  VTK::RenderingLabel
+  VTK::RenderingUI
+  VTK::IOImage
+  VTK::webgpuheaders
+  VTK::RenderingContext2D
+PRIVATE_DEPENDS
+  VTK::CommonDataModel
+  VTK::CommonSystem
+  VTK::fmt
+  VTK::IOXML
+  VTK::RenderingSlang
+TEST_DEPENDS
+  VTK::CommonColor
+  VTK::RenderingSlang
+  VTK::CommonSystem
+  VTK::RenderingAnnotation
+  VTK::FiltersCore
+  VTK::RenderingFreeType
+  VTK::FiltersExtraction
+  VTK::FiltersGeneral
+  VTK::FiltersGeometry
+  VTK::FiltersSources
+  VTK::ImagingCore
+  VTK::RenderingUI
+  VTK::InteractionStyle
+  VTK::InteractionWidgets
+  VTK::IOParallel
+  VTK::TestingCore
+  VTK::TestingRendering
+  VTK::ViewsContext2D
+TEST_OPTIONAL_DEPENDS
+  VTK::RenderingOpenGL2
+INCLUDE_MARSHAL

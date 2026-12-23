@@ -1,0 +1,40 @@
+NAME
+  VTK::RenderingImage
+LIBRARY_NAME
+  vtkRenderingImage
+IMPLEMENTABLE
+KIT
+  VTK::Rendering
+GROUPS
+  Imaging
+  Rendering
+SPDX_LICENSE_IDENTIFIER
+  BSD-3-Clause
+SPDX_COPYRIGHT_TEXT
+  Copyright (c) Ken Martin, Will Schroeder, Bill Lorensen
+DEPENDS
+  VTK::CommonExecutionModel
+  VTK::RenderingCore
+PRIVATE_DEPENDS
+  VTK::CommonCore
+  VTK::CommonDataModel
+  VTK::CommonMath
+  VTK::CommonTransforms
+  VTK::ImagingCore
+TEST_DEPENDS
+  VTK::CommonSystem
+  VTK::FiltersModeling
+  VTK::FiltersSources
+  VTK::FiltersGeometry
+  VTK::FiltersExtraction
+  VTK::IOImage
+  VTK::ImagingCore
+  VTK::ImagingSources
+  VTK::InteractionStyle
+  VTK::TestingCore
+  VTK::TestingRendering
+TEST_OPTIONAL_DEPENDS
+  VTK::RenderingImageWebGPU
+  VTK::RenderingOpenGL2
+  VTK::RenderingWebGPU
+INCLUDE_MARSHAL

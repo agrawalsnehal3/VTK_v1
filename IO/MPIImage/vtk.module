@@ -1,0 +1,34 @@
+NAME
+  VTK::IOMPIImage
+LIBRARY_NAME
+  vtkIOMPIImage
+KIT
+  VTK::Parallel
+GROUPS
+  MPI
+IMPLEMENTS
+  VTK::IOImage
+SPDX_LICENSE_IDENTIFIER
+  BSD-3-Clause
+SPDX_COPYRIGHT_TEXT
+  Copyright (c) Ken Martin, Will Schroeder, Bill Lorensen
+DEPENDS
+  VTK::IOImage
+PRIVATE_DEPENDS
+  VTK::CommonCore
+  VTK::CommonDataModel
+  VTK::CommonTransforms
+  VTK::ParallelCore
+  VTK::ParallelMPI
+  VTK::mpi
+  VTK::vtksys
+TEST_DEPENDS
+  VTK::FiltersSources
+  VTK::FiltersGeometry
+  VTK::InteractionStyle
+  VTK::ParallelMPI
+  VTK::RenderingCore
+  VTK::RenderingOpenGL2
+  VTK::RenderingParallel
+  VTK::TestingCore
+  VTK::TestingRendering
